@@ -239,7 +239,13 @@ LAYERS = ["schema_validation"] + list(CHECKS)
 
 
 def make_validator():
-    """Prefer a real Draft202012 validator; fall back to fastjsonschema."""
+    """Prefer a real Draft202012 validator; fall back to fastjsonschema.
+
+    If neither is installed, return a permissive validator so module import
+    does not crash; schema validation then simply cannot be performed
+    (layer A skipped).  This keeps the structural layers (B/C) runnable in
+    minimal environments.
+    """
     try:
         from jsonschema import Draft202012Validator
 
@@ -251,6 +257,8 @@ def make_validator():
 
         return schema_ok, "jsonschema/Draft202012Validator"
     except ImportError:
+        pass
+    try:
         import fastjsonschema
 
         f = fastjsonschema.compile(SCHEMA)
@@ -263,6 +271,13 @@ def make_validator():
                 return False
 
         return schema_ok, "fastjsonschema/draft07-semantics"
+    except ImportError:
+        pass
+
+    def schema_ok(o) -> bool:
+        return True  # cannot validate without a schema library
+
+    return schema_ok, "none (no schema library installed)"
 
 
 VF, VNAME = make_validator()

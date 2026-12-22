@@ -1,0 +1,15 @@
+interpreter: 3.11.2 (main, Apr  8 2026, 01:58:00) [GCC 12.2.0]
+jsonschema Draft202012Validator | fastjsonschema compile
+
+[block16-candidate] METASCHEMA OK (2020-12)
+[block16-candidate] fastjsonschema compile OK (silent 2020-12 acceptance reproduced)
+[block16-candidate] empty-extraction instance valid: True
+[block16-candidate] instance with forbidden completion_status valid: False (must be False)
+[block16-candidate] instance with forbidden confidence valid: False (must be False)
+
+[block19-schema.json] METASCHEMA OK (2020-12)
+[block19-schema.json] fastjsonschema compile OK (silent 2020-12 acceptance reproduced)
+[block19-schema.json] empty-extraction instance valid: True
+[block19-schema.json] instance with forbidden completion_status valid: False (must be False)
+[block19-schema.json] instance with forbidden confidence valid: False (must be False)
+

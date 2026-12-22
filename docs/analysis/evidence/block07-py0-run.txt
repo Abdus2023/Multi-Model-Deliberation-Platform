@@ -1,0 +1,12 @@
+### re-execution of 07-t04-executed.md python fence #0
+### interpreter: 3.11.2 (main, Apr  8 2026, 01:58:00) [GCC 12.2.0] | exit_code=1
+
+--- stdout ---
+
+--- stderr ---
+Traceback (most recent call last):
+  File "/home/user/Multi-Model-Deliberation-Platform/docs/analysis/evidence/block07-py0-source.py", line 1, in <module>
+    k.submit("adv", p1, "hidden_premise", "premise_disclosure")   # استيلاء مسبق
+    ^
+NameError: name 'k' is not defined
+

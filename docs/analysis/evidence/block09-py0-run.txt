@@ -1,0 +1,18 @@
+### re-execution of 09-reproduction-debt-paid-t04-file.md python fence #0
+### interpreter: 3.11.2 (main, Apr  8 2026, 01:58:00) [GCC 12.2.0] | exit_code=1
+
+--- stdout ---
+
+--- stderr ---
+Traceback (most recent call last):
+  File "/home/user/Multi-Model-Deliberation-Platform/docs/analysis/evidence/block09-py0-source.py", line 90, in <module>
+    r=suite(cfg); print(lbl, f"{sum(p for _,p in r)}/8", [n for n,p in r if not p])
+      ^^^^^^^^^^
+  File "/home/user/Multi-Model-Deliberation-Platform/docs/analysis/evidence/block09-py0-source.py", line 80, in suite
+    k,root,v=scenario(cfg); o=k.objs[v]; blk=k.blocked(root)
+             ^^^^^^^^^^^^^
+  File "/home/user/Multi-Model-Deliberation-Platform/docs/analysis/evidence/block09-py0-source.py", line 75, in scenario
+    k.submit("honest",p1,"hidden_premise","premise_disclosure"); k.withdraw("adv",valid_oid)
+                                                                                  ^^^^^^^^^
+NameError: name 'valid_oid' is not defined
+

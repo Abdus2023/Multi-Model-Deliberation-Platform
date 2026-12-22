@@ -1,0 +1,10 @@
+### block-09 T04 file — minimal-patch derivative (binding valid_oid=v restored)
+### interpreter: 3.11.2 (main, Apr  8 2026, 01:58:00) [GCC 12.2.0] | exit_code=0
+
+--- stdout ---
+NAIVE 4/8 ['C3 valid survives', 'C4 valid blocks root', 'C5 flood does not block', 'C6 budget never refutes']
+REJECT-ALL 5/8 ['C3 valid survives', 'C4 valid blocks root', 'C5 flood does not block']
+FAIR 8/8 []
+
+--- stderr ---
+

@@ -1,0 +1,50 @@
+### re-execution of 15-t06b-file-as-run.md python fence #0
+### interpreter: 3.11.2 (main, Apr  8 2026, 01:58:00) [GCC 12.2.0] | exit_code=0
+
+--- stdout ---
+== A. offset convention ==
+  utf16 (3, 19)  codepoint (2, 18)
+  U16 + u16 offsets : True
+  cp  + cp  offsets : True
+  cp  + u16 offsets : False -> slices 'عض الحالات فشلت'
+== B. hidden Cf ==
+  Cf present: ['0x200f']
+  literal match of dropped-Cf quote: False
+== C. normalization ==
+  reordered marks raw eq=False NFC eq=True
+  sha raw 86cfe810864c / ecc0ae15adad
+  sha NFC 86cfe810864c / 86cfe810864c
+  U+FEFB vs lam+alef raw=False NFC=False NFKC=True
+== D. degenerate spans ==
+  whitespace  verbatim=True u16=True hard=(False, 'no_propositional_content')
+  space       verbatim=True u16=True hard=(False, 'no_propositional_content')
+  punct       verbatim=True u16=True hard=(False, 'no_propositional_content')
+
+ID    expected               FIXED                  their-type diffs
+B01   violation              violation              ['quantifier']
+B02   violation              violation              ['polarity']
+B03   violation              violation              ['modality']
+B04   violation              violation              ['conditions']
+B05   violation              violation              ['exceptions']
+B06   violation              violation              ['domain_ref']
+B07   violation              violation              []
+B08   violation              violation              ['polarity', 'modality']
+B09   violation              violation              []
+B10   valid                  valid                  []
+B11   valid                  valid                  []
+B12   valid                  valid                  []
+B13   violation              violation              ['quantifier', 'modality']
+B14   valid                  valid                  []
+B15   completeness_failure   completeness_failure   []
+B16   valid                  valid                  []
+
+FIXED 16/16   their-type 14/16
+invisible to their type: ['B07', 'B09']
+
+== isolations ==
+  B08 pure FIXED: ('violation', [('epistemic_operator', 'critical')]) their: [] -> valid
+  B07 pure FIXED: ('violation', [('relation_strength', 'critical')]) their: [] -> valid
+  completion: model='complete', 1 of 2 gold -> completeness_failure
+
+--- stderr ---
+

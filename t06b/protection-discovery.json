@@ -1,0 +1,218 @@
+{
+  "effect_on_this_fixture_set": "none - cuts unchanged; procedure now sound in general",
+  "layers": [
+    "schema_validation",
+    "span_order",
+    "span_literal",
+    "span_content",
+    "local_id_unique",
+    "nonempty_output",
+    "relation_needs_object",
+    "qualified_text_content",
+    "no_forbidden_fields"
+  ],
+  "method": "full minimal-cut ablation over all cardinalities; supersets of found cuts skipped",
+  "per_case": {
+    "K02": {
+      "baseline": "schema_failure",
+      "expected": "schema_failure",
+      "minimal_cuts": [
+        [
+          "schema_validation",
+          "no_forbidden_fields"
+        ]
+      ],
+      "redundant": true,
+      "single_layer_passes": []
+    },
+    "K03": {
+      "baseline": "schema_failure",
+      "expected": "schema_failure",
+      "minimal_cuts": [
+        [
+          "schema_validation"
+        ]
+      ],
+      "redundant": false,
+      "single_layer_passes": [
+        "schema_validation"
+      ]
+    },
+    "K04": {
+      "baseline": "schema_failure",
+      "expected": "schema_failure",
+      "minimal_cuts": [
+        [
+          "schema_validation"
+        ]
+      ],
+      "redundant": false,
+      "single_layer_passes": [
+        "schema_validation"
+      ]
+    },
+    "K05": {
+      "baseline": "structural_failure:local_id_unique",
+      "expected": "structural_failure",
+      "minimal_cuts": [
+        [
+          "local_id_unique"
+        ]
+      ],
+      "redundant": false,
+      "single_layer_passes": [
+        "local_id_unique"
+      ]
+    },
+    "K06": {
+      "baseline": "structural_failure:nonempty_output",
+      "expected": "structural_failure",
+      "minimal_cuts": [
+        [
+          "nonempty_output"
+        ]
+      ],
+      "redundant": false,
+      "single_layer_passes": [
+        "nonempty_output"
+      ]
+    },
+    "K07": {
+      "baseline": "structural_failure:span_order",
+      "expected": "structural_failure",
+      "minimal_cuts": [
+        [
+          "span_order",
+          "span_literal"
+        ]
+      ],
+      "redundant": true,
+      "single_layer_passes": []
+    },
+    "K08": {
+      "baseline": "structural_failure:span_literal",
+      "expected": "structural_failure",
+      "minimal_cuts": [
+        [
+          "span_literal"
+        ]
+      ],
+      "redundant": false,
+      "single_layer_passes": [
+        "span_literal"
+      ]
+    },
+    "K09": {
+      "baseline": "structural_failure:span_content",
+      "expected": "structural_failure",
+      "minimal_cuts": [
+        [
+          "span_content"
+        ]
+      ],
+      "redundant": false,
+      "single_layer_passes": [
+        "span_content"
+      ]
+    },
+    "K10": {
+      "baseline": "schema_failure",
+      "expected": "schema_failure",
+      "minimal_cuts": [
+        [
+          "schema_validation",
+          "relation_needs_object"
+        ]
+      ],
+      "redundant": true,
+      "single_layer_passes": []
+    },
+    "K11": {
+      "baseline": "schema_failure",
+      "expected": "schema_failure",
+      "minimal_cuts": [
+        [
+          "schema_validation"
+        ]
+      ],
+      "redundant": false,
+      "single_layer_passes": [
+        "schema_validation"
+      ]
+    },
+    "K12": {
+      "baseline": "schema_failure",
+      "expected": "schema_failure",
+      "minimal_cuts": [
+        [
+          "schema_validation"
+        ]
+      ],
+      "redundant": false,
+      "single_layer_passes": [
+        "schema_validation"
+      ]
+    },
+    "K14": {
+      "baseline": "schema_failure",
+      "expected": "schema_failure",
+      "minimal_cuts": [
+        [
+          "schema_validation",
+          "relation_needs_object",
+          "qualified_text_content"
+        ]
+      ],
+      "redundant": true,
+      "single_layer_passes": []
+    },
+    "K15": {
+      "baseline": "structural_failure:span_content",
+      "expected": "structural_failure",
+      "minimal_cuts": [
+        [
+          "span_content",
+          "relation_needs_object",
+          "qualified_text_content"
+        ]
+      ],
+      "redundant": true,
+      "single_layer_passes": []
+    },
+    "K16": {
+      "baseline": "structural_failure:span_content",
+      "expected": "structural_failure",
+      "minimal_cuts": [
+        [
+          "span_content",
+          "qualified_text_content"
+        ]
+      ],
+      "redundant": true,
+      "single_layer_passes": []
+    }
+  },
+  "procedure_bug_fixed": "previous search broke at first cardinality; misses minimal cuts of larger size when smaller ones exist (non-monotone layer interaction)",
+  "synthetic_witness": {
+    "layers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "new_result": [
+      [
+        "A"
+      ],
+      [
+        "B",
+        "C"
+      ]
+    ],
+    "old_result": [
+      [
+        "A"
+      ]
+    ],
+    "rule": "caught by {A} alone OR by {B,C} together"
+  }
+}

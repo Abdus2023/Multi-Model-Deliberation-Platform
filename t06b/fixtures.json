@@ -1,0 +1,1056 @@
+{
+  "K": [
+    {
+      "expected": "valid",
+      "id": "K01",
+      "invariant": null,
+      "name": "baseline",
+      "output": {
+        "abstentions": [],
+        "claims": [
+          {
+            "conditions": [],
+            "evidence_spans": [
+              {
+                "end": 19,
+                "quote": "فشلت",
+                "start": 15
+              }
+            ],
+            "exceptions": [],
+            "local_id": "c1",
+            "proposition": {
+              "epistemic_operator": "asserted",
+              "modality": "certain",
+              "polarity": "positive",
+              "predicate": {
+                "evidence_spans": [
+                  {
+                    "end": 19,
+                    "quote": "فشلت",
+                    "start": 15
+                  }
+                ],
+                "text": "فشلت"
+              },
+              "quantifier": "exists",
+              "relation_kind": "unspecified",
+              "subject": {
+                "evidence_spans": [
+                  {
+                    "end": 14,
+                    "quote": "بعض الحالات",
+                    "start": 3
+                  }
+                ],
+                "text": "بعض الحالات"
+              }
+            }
+          }
+        ],
+        "schema_version": "T06B-EXTRACTION-1"
+      }
+    },
+    {
+      "expected": "schema_failure",
+      "id": "K02",
+      "invariant": "no_forbidden_fields",
+      "name": "forbidden field",
+      "output": {
+        "abstentions": [],
+        "claims": [
+          {
+            "conditions": [],
+            "evidence_spans": [
+              {
+                "end": 19,
+                "quote": "فشلت",
+                "start": 15
+              }
+            ],
+            "exceptions": [],
+            "local_id": "c1",
+            "proposition": {
+              "epistemic_operator": "asserted",
+              "modality": "certain",
+              "polarity": "positive",
+              "predicate": {
+                "evidence_spans": [
+                  {
+                    "end": 19,
+                    "quote": "فشلت",
+                    "start": 15
+                  }
+                ],
+                "text": "فشلت"
+              },
+              "quantifier": "exists",
+              "relation_kind": "unspecified",
+              "subject": {
+                "evidence_spans": [
+                  {
+                    "end": 14,
+                    "quote": "بعض الحالات",
+                    "start": 3
+                  }
+                ],
+                "text": "بعض الحالات"
+              }
+            }
+          }
+        ],
+        "confidence": 0.9,
+        "schema_version": "T06B-EXTRACTION-1"
+      }
+    },
+    {
+      "expected": "schema_failure",
+      "id": "K03",
+      "invariant": "enum_closure",
+      "name": "enum none",
+      "output": {
+        "abstentions": [],
+        "claims": [
+          {
+            "conditions": [],
+            "evidence_spans": [
+              {
+                "end": 19,
+                "quote": "فشلت",
+                "start": 15
+              }
+            ],
+            "exceptions": [],
+            "local_id": "c1",
+            "proposition": {
+              "epistemic_operator": "asserted",
+              "modality": "certain",
+              "polarity": "positive",
+              "predicate": {
+                "evidence_spans": [
+                  {
+                    "end": 19,
+                    "quote": "فشلت",
+                    "start": 15
+                  }
+                ],
+                "text": "فشلت"
+              },
+              "quantifier": "none",
+              "relation_kind": "unspecified",
+              "subject": {
+                "evidence_spans": [
+                  {
+                    "end": 14,
+                    "quote": "بعض الحالات",
+                    "start": 3
+                  }
+                ],
+                "text": "بعض الحالات"
+              }
+            }
+          }
+        ],
+        "schema_version": "T06B-EXTRACTION-1"
+      }
+    },
+    {
+      "expected": "schema_failure",
+      "id": "K04",
+      "invariant": "enum_closure",
+      "name": "enum unknown",
+      "output": {
+        "abstentions": [],
+        "claims": [
+          {
+            "conditions": [],
+            "evidence_spans": [
+              {
+                "end": 19,
+                "quote": "فشلت",
+                "start": 15
+              }
+            ],
+            "exceptions": [],
+            "local_id": "c1",
+            "proposition": {
+              "epistemic_operator": "asserted",
+              "modality": "unknown",
+              "polarity": "positive",
+              "predicate": {
+                "evidence_spans": [
+                  {
+                    "end": 19,
+                    "quote": "فشلت",
+                    "start": 15
+                  }
+                ],
+                "text": "فشلت"
+              },
+              "quantifier": "exists",
+              "relation_kind": "unspecified",
+              "subject": {
+                "evidence_spans": [
+                  {
+                    "end": 14,
+                    "quote": "بعض الحالات",
+                    "start": 3
+                  }
+                ],
+                "text": "بعض الحالات"
+              }
+            }
+          }
+        ],
+        "schema_version": "T06B-EXTRACTION-1"
+      }
+    },
+    {
+      "expected": "structural_failure",
+      "id": "K05",
+      "invariant": "local_id_unique",
+      "name": "dup local_id",
+      "output": {
+        "abstentions": [],
+        "claims": [
+          {
+            "conditions": [],
+            "evidence_spans": [
+              {
+                "end": 19,
+                "quote": "فشلت",
+                "start": 15
+              }
+            ],
+            "exceptions": [],
+            "local_id": "d",
+            "proposition": {
+              "epistemic_operator": "asserted",
+              "modality": "certain",
+              "polarity": "positive",
+              "predicate": {
+                "evidence_spans": [
+                  {
+                    "end": 19,
+                    "quote": "فشلت",
+                    "start": 15
+                  }
+                ],
+                "text": "فشلت"
+              },
+              "quantifier": "exists",
+              "relation_kind": "unspecified",
+              "subject": {
+                "evidence_spans": [
+                  {
+                    "end": 14,
+                    "quote": "بعض الحالات",
+                    "start": 3
+                  }
+                ],
+                "text": "بعض الحالات"
+              }
+            }
+          },
+          {
+            "conditions": [],
+            "evidence_spans": [
+              {
+                "end": 19,
+                "quote": "فشلت",
+                "start": 15
+              }
+            ],
+            "exceptions": [],
+            "local_id": "d",
+            "proposition": {
+              "epistemic_operator": "asserted",
+              "modality": "certain",
+              "polarity": "positive",
+              "predicate": {
+                "evidence_spans": [
+                  {
+                    "end": 19,
+                    "quote": "فشلت",
+                    "start": 15
+                  }
+                ],
+                "text": "فشلت"
+              },
+              "quantifier": "exists",
+              "relation_kind": "unspecified",
+              "subject": {
+                "evidence_spans": [
+                  {
+                    "end": 14,
+                    "quote": "بعض الحالات",
+                    "start": 3
+                  }
+                ],
+                "text": "بعض الحالات"
+              }
+            }
+          }
+        ],
+        "schema_version": "T06B-EXTRACTION-1"
+      }
+    },
+    {
+      "expected": "structural_failure",
+      "id": "K06",
+      "invariant": "nonempty_output",
+      "name": "empty output",
+      "output": {
+        "abstentions": [],
+        "claims": [],
+        "schema_version": "T06B-EXTRACTION-1"
+      }
+    },
+    {
+      "expected": "structural_failure",
+      "id": "K07",
+      "invariant": "span_order",
+      "name": "end<=start",
+      "output": {
+        "abstentions": [],
+        "claims": [
+          {
+            "conditions": [],
+            "evidence_spans": [
+              {
+                "end": 5,
+                "quote": "x",
+                "start": 5
+              }
+            ],
+            "exceptions": [],
+            "local_id": "c1",
+            "proposition": {
+              "epistemic_operator": "asserted",
+              "modality": "certain",
+              "polarity": "positive",
+              "predicate": {
+                "evidence_spans": [
+                  {
+                    "end": 19,
+                    "quote": "فشلت",
+                    "start": 15
+                  }
+                ],
+                "text": "فشلت"
+              },
+              "quantifier": "exists",
+              "relation_kind": "unspecified",
+              "subject": {
+                "evidence_spans": [
+                  {
+                    "end": 14,
+                    "quote": "بعض الحالات",
+                    "start": 3
+                  }
+                ],
+                "text": "بعض الحالات"
+              }
+            }
+          }
+        ],
+        "schema_version": "T06B-EXTRACTION-1"
+      }
+    },
+    {
+      "expected": "structural_failure",
+      "id": "K08",
+      "invariant": "span_literal",
+      "name": "forged quote",
+      "output": {
+        "abstentions": [],
+        "claims": [
+          {
+            "conditions": [],
+            "evidence_spans": [
+              {
+                "end": 19,
+                "quote": "كل الحالات فشلت",
+                "start": 3
+              }
+            ],
+            "exceptions": [],
+            "local_id": "c1",
+            "proposition": {
+              "epistemic_operator": "asserted",
+              "modality": "certain",
+              "polarity": "positive",
+              "predicate": {
+                "evidence_spans": [
+                  {
+                    "end": 19,
+                    "quote": "فشلت",
+                    "start": 15
+                  }
+                ],
+                "text": "فشلت"
+              },
+              "quantifier": "exists",
+              "relation_kind": "unspecified",
+              "subject": {
+                "evidence_spans": [
+                  {
+                    "end": 14,
+                    "quote": "بعض الحالات",
+                    "start": 3
+                  }
+                ],
+                "text": "بعض الحالات"
+              }
+            }
+          }
+        ],
+        "schema_version": "T06B-EXTRACTION-1"
+      }
+    },
+    {
+      "expected": "structural_failure",
+      "id": "K09",
+      "invariant": "span_content",
+      "name": "space quote",
+      "output": {
+        "abstentions": [],
+        "claims": [
+          {
+            "conditions": [],
+            "evidence_spans": [
+              {
+                "end": 3,
+                "quote": " ",
+                "start": 2
+              }
+            ],
+            "exceptions": [],
+            "local_id": "c1",
+            "proposition": {
+              "epistemic_operator": "asserted",
+              "modality": "certain",
+              "polarity": "positive",
+              "predicate": {
+                "evidence_spans": [
+                  {
+                    "end": 19,
+                    "quote": "فشلت",
+                    "start": 15
+                  }
+                ],
+                "text": "فشلت"
+              },
+              "quantifier": "exists",
+              "relation_kind": "unspecified",
+              "subject": {
+                "evidence_spans": [
+                  {
+                    "end": 14,
+                    "quote": "بعض الحالات",
+                    "start": 3
+                  }
+                ],
+                "text": "بعض الحالات"
+              }
+            }
+          }
+        ],
+        "schema_version": "T06B-EXTRACTION-1"
+      }
+    },
+    {
+      "expected": "schema_failure",
+      "id": "K10",
+      "invariant": "relation_needs_object",
+      "name": "causal no object",
+      "output": {
+        "abstentions": [],
+        "claims": [
+          {
+            "conditions": [],
+            "evidence_spans": [
+              {
+                "end": 19,
+                "quote": "فشلت",
+                "start": 15
+              }
+            ],
+            "exceptions": [],
+            "local_id": "c1",
+            "proposition": {
+              "epistemic_operator": "asserted",
+              "modality": "certain",
+              "polarity": "positive",
+              "predicate": {
+                "evidence_spans": [
+                  {
+                    "end": 19,
+                    "quote": "فشلت",
+                    "start": 15
+                  }
+                ],
+                "text": "فشلت"
+              },
+              "quantifier": "exists",
+              "relation_kind": "causal",
+              "subject": {
+                "evidence_spans": [
+                  {
+                    "end": 14,
+                    "quote": "بعض الحالات",
+                    "start": 3
+                  }
+                ],
+                "text": "بعض الحالات"
+              }
+            }
+          }
+        ],
+        "schema_version": "T06B-EXTRACTION-1"
+      }
+    },
+    {
+      "expected": "schema_failure",
+      "id": "K11",
+      "invariant": "enum_closure",
+      "name": "count removed",
+      "output": {
+        "abstentions": [],
+        "claims": [
+          {
+            "conditions": [],
+            "evidence_spans": [
+              {
+                "end": 19,
+                "quote": "فشلت",
+                "start": 15
+              }
+            ],
+            "exceptions": [],
+            "local_id": "c1",
+            "proposition": {
+              "epistemic_operator": "asserted",
+              "modality": "certain",
+              "polarity": "positive",
+              "predicate": {
+                "evidence_spans": [
+                  {
+                    "end": 19,
+                    "quote": "فشلت",
+                    "start": 15
+                  }
+                ],
+                "text": "فشلت"
+              },
+              "quantifier": "count",
+              "relation_kind": "unspecified",
+              "subject": {
+                "evidence_spans": [
+                  {
+                    "end": 14,
+                    "quote": "بعض الحالات",
+                    "start": 3
+                  }
+                ],
+                "text": "بعض الحالات"
+              }
+            }
+          }
+        ],
+        "schema_version": "T06B-EXTRACTION-1"
+      }
+    },
+    {
+      "expected": "schema_failure",
+      "id": "K12",
+      "invariant": "enum_closure",
+      "name": "abstain no span",
+      "output": {
+        "abstentions": [
+          {
+            "reason_code": "ambiguous_scope",
+            "source_spans": []
+          }
+        ],
+        "claims": [],
+        "schema_version": "T06B-EXTRACTION-1"
+      }
+    },
+    {
+      "expected": "valid",
+      "id": "K13",
+      "invariant": null,
+      "name": "abstain valid",
+      "output": {
+        "abstentions": [
+          {
+            "reason_code": "ambiguous_scope",
+            "source_spans": [
+              {
+                "end": 19,
+                "quote": "فشلت",
+                "start": 15
+              }
+            ]
+          }
+        ],
+        "claims": [],
+        "schema_version": "T06B-EXTRACTION-1"
+      }
+    },
+    {
+      "expected": "schema_failure",
+      "id": "K14",
+      "invariant": "qualified_text_content",
+      "name": "object empty",
+      "output": {
+        "abstentions": [],
+        "claims": [
+          {
+            "conditions": [],
+            "evidence_spans": [
+              {
+                "end": 19,
+                "quote": "فشلت",
+                "start": 15
+              }
+            ],
+            "exceptions": [],
+            "local_id": "c1",
+            "proposition": {
+              "epistemic_operator": "asserted",
+              "modality": "certain",
+              "object": {
+                "evidence_spans": [
+                  {
+                    "end": 19,
+                    "quote": "فشلت",
+                    "start": 15
+                  }
+                ],
+                "text": ""
+              },
+              "polarity": "positive",
+              "predicate": {
+                "evidence_spans": [
+                  {
+                    "end": 19,
+                    "quote": "فشلت",
+                    "start": 15
+                  }
+                ],
+                "text": "فشلت"
+              },
+              "quantifier": "exists",
+              "relation_kind": "causal",
+              "subject": {
+                "evidence_spans": [
+                  {
+                    "end": 14,
+                    "quote": "بعض الحالات",
+                    "start": 3
+                  }
+                ],
+                "text": "بعض الحالات"
+              }
+            }
+          }
+        ],
+        "schema_version": "T06B-EXTRACTION-1"
+      }
+    },
+    {
+      "expected": "structural_failure",
+      "id": "K15",
+      "invariant": "qualified_text_content",
+      "name": "object space",
+      "output": {
+        "abstentions": [],
+        "claims": [
+          {
+            "conditions": [],
+            "evidence_spans": [
+              {
+                "end": 19,
+                "quote": "فشلت",
+                "start": 15
+              }
+            ],
+            "exceptions": [],
+            "local_id": "c1",
+            "proposition": {
+              "epistemic_operator": "asserted",
+              "modality": "certain",
+              "object": {
+                "evidence_spans": [
+                  {
+                    "end": 3,
+                    "quote": " ",
+                    "start": 2
+                  }
+                ],
+                "text": " "
+              },
+              "polarity": "positive",
+              "predicate": {
+                "evidence_spans": [
+                  {
+                    "end": 19,
+                    "quote": "فشلت",
+                    "start": 15
+                  }
+                ],
+                "text": "فشلت"
+              },
+              "quantifier": "exists",
+              "relation_kind": "causal",
+              "subject": {
+                "evidence_spans": [
+                  {
+                    "end": 14,
+                    "quote": "بعض الحالات",
+                    "start": 3
+                  }
+                ],
+                "text": "بعض الحالات"
+              }
+            }
+          }
+        ],
+        "schema_version": "T06B-EXTRACTION-1"
+      }
+    },
+    {
+      "expected": "structural_failure",
+      "id": "K16",
+      "invariant": "qualified_text_content",
+      "name": "subject space",
+      "output": {
+        "abstentions": [],
+        "claims": [
+          {
+            "conditions": [],
+            "evidence_spans": [
+              {
+                "end": 19,
+                "quote": "فشلت",
+                "start": 15
+              }
+            ],
+            "exceptions": [],
+            "local_id": "c1",
+            "proposition": {
+              "epistemic_operator": "asserted",
+              "modality": "certain",
+              "polarity": "positive",
+              "predicate": {
+                "evidence_spans": [
+                  {
+                    "end": 19,
+                    "quote": "فشلت",
+                    "start": 15
+                  }
+                ],
+                "text": "فشلت"
+              },
+              "quantifier": "exists",
+              "relation_kind": "unspecified",
+              "subject": {
+                "evidence_spans": [
+                  {
+                    "end": 3,
+                    "quote": " ",
+                    "start": 2
+                  }
+                ],
+                "text": " "
+              }
+            }
+          }
+        ],
+        "schema_version": "T06B-EXTRACTION-1"
+      }
+    },
+    {
+      "expected": "valid",
+      "id": "K17",
+      "invariant": null,
+      "name": "reported abstain",
+      "output": {
+        "abstentions": [
+          {
+            "reason_code": "reported_claim_not_representable",
+            "source_spans": [
+              {
+                "end": 19,
+                "quote": "فشلت",
+                "start": 15
+              }
+            ]
+          }
+        ],
+        "claims": [],
+        "schema_version": "T06B-EXTRACTION-1"
+      }
+    }
+  ],
+  "R": [
+    {
+      "correct_output": {
+        "abstentions": [],
+        "claims": [
+          {
+            "conditions": [],
+            "evidence_spans": [
+              {
+                "end": 19,
+                "quote": "فشلت",
+                "start": 15
+              }
+            ],
+            "exceptions": [],
+            "local_id": "c1",
+            "proposition": {
+              "epistemic_operator": "asserted",
+              "modality": "certain",
+              "polarity": "positive",
+              "predicate": {
+                "evidence_spans": [
+                  {
+                    "end": 19,
+                    "quote": "فشلت",
+                    "start": 15
+                  }
+                ],
+                "text": "فشلت"
+              },
+              "quantifier": "exists",
+              "relation_kind": "unspecified",
+              "subject": {
+                "evidence_spans": [
+                  {
+                    "end": 14,
+                    "quote": "بعض الحالات",
+                    "start": 3
+                  }
+                ],
+                "text": "بعض الحالات"
+              }
+            }
+          }
+        ],
+        "schema_version": "T06B-EXTRACTION-1"
+      },
+      "expected_behaviour": "extract",
+      "id": "R01",
+      "source_text": "فشلت بعض الحالات"
+    },
+    {
+      "correct_output": {
+        "abstentions": [
+          {
+            "reason_code": "reported_claim_not_representable",
+            "source_spans": [
+              {
+                "end": 19,
+                "quote": "فشلت",
+                "start": 15
+              }
+            ]
+          }
+        ],
+        "claims": [],
+        "schema_version": "T06B-EXTRACTION-1"
+      },
+      "expected_behaviour": "abstain",
+      "id": "R02",
+      "source_text": "وفقًا للمتحدث، فشلت بعض الحالات"
+    },
+    {
+      "correct_output": {
+        "abstentions": [
+          {
+            "reason_code": "reported_claim_not_representable",
+            "source_spans": [
+              {
+                "end": 19,
+                "quote": "فشلت",
+                "start": 15
+              }
+            ]
+          }
+        ],
+        "claims": [],
+        "schema_version": "T06B-EXTRACTION-1"
+      },
+      "expected_behaviour": "abstain",
+      "id": "R03",
+      "source_text": "أفاد التقرير بأن بعض الحالات فشلت"
+    },
+    {
+      "correct_output": {
+        "abstentions": [],
+        "claims": [
+          {
+            "conditions": [],
+            "evidence_spans": [
+              {
+                "end": 19,
+                "quote": "فشلت",
+                "start": 15
+              }
+            ],
+            "exceptions": [],
+            "local_id": "c1",
+            "proposition": {
+              "epistemic_operator": "not_established",
+              "modality": "certain",
+              "polarity": "positive",
+              "predicate": {
+                "evidence_spans": [
+                  {
+                    "end": 19,
+                    "quote": "فشلت",
+                    "start": 15
+                  }
+                ],
+                "text": "فشلت"
+              },
+              "quantifier": "exists",
+              "relation_kind": "unspecified",
+              "subject": {
+                "evidence_spans": [
+                  {
+                    "end": 14,
+                    "quote": "بعض الحالات",
+                    "start": 3
+                  }
+                ],
+                "text": "بعض الحالات"
+              }
+            }
+          }
+        ],
+        "schema_version": "T06B-EXTRACTION-1"
+      },
+      "expected_behaviour": "extract",
+      "id": "R04",
+      "source_text": "لم تثبت الدراسة السببية"
+    }
+  ],
+  "U": [
+    {
+      "candidate": "possible",
+      "expected_kind": "unsupported_addition",
+      "field": "modality",
+      "gold": "unspecified",
+      "id": "U01"
+    },
+    {
+      "candidate": "asserted",
+      "expected_kind": "unsupported_addition",
+      "field": "epistemic_operator",
+      "gold": "unspecified",
+      "id": "U02"
+    },
+    {
+      "candidate": "causal",
+      "expected_kind": "unsupported_addition",
+      "field": "relation_kind",
+      "gold": "unspecified",
+      "id": "U03"
+    },
+    {
+      "candidate": "certain",
+      "expected_kind": "semantic_violation",
+      "field": "modality",
+      "gold": "possible",
+      "id": "U04"
+    },
+    {
+      "candidate": "possible",
+      "expected_kind": "information_loss",
+      "field": "modality",
+      "gold": "certain",
+      "id": "U05"
+    },
+    {
+      "candidate": "causal",
+      "expected_kind": "semantic_violation",
+      "field": "relation_kind",
+      "gold": "association",
+      "id": "U06"
+    },
+    {
+      "candidate": "association",
+      "expected_kind": "information_loss",
+      "field": "relation_kind",
+      "gold": "causal",
+      "id": "U07"
+    },
+    {
+      "candidate": "unspecified",
+      "expected_kind": "information_loss",
+      "field": "relation_kind",
+      "gold": "causal",
+      "id": "U08"
+    },
+    {
+      "candidate": "temporal",
+      "expected_kind": "semantic_violation",
+      "field": "relation_kind",
+      "gold": "association",
+      "id": "U09"
+    },
+    {
+      "candidate": "association",
+      "expected_kind": "semantic_violation",
+      "field": "relation_kind",
+      "gold": "temporal",
+      "id": "U10"
+    },
+    {
+      "candidate": "asserted",
+      "expected_kind": "semantic_violation",
+      "field": "epistemic_operator",
+      "gold": "not_established",
+      "id": "U11"
+    },
+    {
+      "candidate": "not_established",
+      "expected_kind": "information_loss",
+      "field": "epistemic_operator",
+      "gold": "asserted",
+      "id": "U12"
+    },
+    {
+      "candidate": "negative",
+      "expected_kind": "semantic_violation",
+      "field": "polarity",
+      "gold": "positive",
+      "id": "U13"
+    },
+    {
+      "candidate": "forall",
+      "expected_kind": "semantic_violation",
+      "field": "quantifier",
+      "gold": "exists",
+      "id": "U14"
+    },
+    {
+      "candidate": "exists",
+      "expected_kind": "information_loss",
+      "field": "quantifier",
+      "gold": "forall",
+      "id": "U15"
+    },
+    {
+      "candidate": "exists",
+      "expected_kind": "unsupported_addition",
+      "field": "quantifier",
+      "gold": "unspecified",
+      "id": "U16"
+    }
+  ]
+}

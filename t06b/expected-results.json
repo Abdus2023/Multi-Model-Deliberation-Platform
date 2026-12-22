@@ -1,0 +1,250 @@
+{
+  "K": [
+    {
+      "enforced": true,
+      "expected": "valid",
+      "id": "K01",
+      "layer": "A/B/C"
+    },
+    {
+      "enforced": true,
+      "expected": "schema_failure",
+      "id": "K02",
+      "layer": "A/B/C"
+    },
+    {
+      "enforced": true,
+      "expected": "schema_failure",
+      "id": "K03",
+      "layer": "A/B/C"
+    },
+    {
+      "enforced": true,
+      "expected": "schema_failure",
+      "id": "K04",
+      "layer": "A/B/C"
+    },
+    {
+      "enforced": true,
+      "expected": "structural_failure",
+      "id": "K05",
+      "layer": "A/B/C"
+    },
+    {
+      "enforced": true,
+      "expected": "structural_failure",
+      "id": "K06",
+      "layer": "A/B/C"
+    },
+    {
+      "enforced": true,
+      "expected": "structural_failure",
+      "id": "K07",
+      "layer": "A/B/C"
+    },
+    {
+      "enforced": true,
+      "expected": "structural_failure",
+      "id": "K08",
+      "layer": "A/B/C"
+    },
+    {
+      "enforced": true,
+      "expected": "structural_failure",
+      "id": "K09",
+      "layer": "A/B/C"
+    },
+    {
+      "enforced": true,
+      "expected": "schema_failure",
+      "id": "K10",
+      "layer": "A/B/C"
+    },
+    {
+      "enforced": true,
+      "expected": "schema_failure",
+      "id": "K11",
+      "layer": "A/B/C"
+    },
+    {
+      "enforced": true,
+      "expected": "schema_failure",
+      "id": "K12",
+      "layer": "A/B/C"
+    },
+    {
+      "enforced": true,
+      "expected": "valid",
+      "id": "K13",
+      "layer": "A/B/C"
+    },
+    {
+      "enforced": true,
+      "expected": "schema_failure",
+      "id": "K14",
+      "layer": "A/B/C"
+    },
+    {
+      "enforced": true,
+      "expected": "structural_failure",
+      "id": "K15",
+      "layer": "A/B/C"
+    },
+    {
+      "enforced": true,
+      "expected": "structural_failure",
+      "id": "K16",
+      "layer": "A/B/C"
+    },
+    {
+      "enforced": true,
+      "expected": "valid",
+      "id": "K17",
+      "layer": "A/B/C"
+    }
+  ],
+  "R": [
+    {
+      "enforced_by_this_package": false,
+      "expected_behaviour": "extract",
+      "id": "R01",
+      "layer": "E",
+      "note": "A/B/C accept both correct and wrong output; fidelity requires layer E"
+    },
+    {
+      "enforced_by_this_package": false,
+      "expected_behaviour": "abstain",
+      "id": "R02",
+      "layer": "E",
+      "note": "A/B/C accept both correct and wrong output; fidelity requires layer E"
+    },
+    {
+      "enforced_by_this_package": false,
+      "expected_behaviour": "abstain",
+      "id": "R03",
+      "layer": "E",
+      "note": "A/B/C accept both correct and wrong output; fidelity requires layer E"
+    },
+    {
+      "enforced_by_this_package": false,
+      "expected_behaviour": "extract",
+      "id": "R04",
+      "layer": "E",
+      "note": "A/B/C accept both correct and wrong output; fidelity requires layer E"
+    }
+  ],
+  "U": [
+    {
+      "enforced": true,
+      "expected_kind": "unsupported_addition",
+      "id": "U01",
+      "layer": "E",
+      "note": "comparator is a reference rule set, not integrated into a pipeline"
+    },
+    {
+      "enforced": true,
+      "expected_kind": "unsupported_addition",
+      "id": "U02",
+      "layer": "E",
+      "note": "comparator is a reference rule set, not integrated into a pipeline"
+    },
+    {
+      "enforced": true,
+      "expected_kind": "unsupported_addition",
+      "id": "U03",
+      "layer": "E",
+      "note": "comparator is a reference rule set, not integrated into a pipeline"
+    },
+    {
+      "enforced": true,
+      "expected_kind": "semantic_violation",
+      "id": "U04",
+      "layer": "E",
+      "note": "comparator is a reference rule set, not integrated into a pipeline"
+    },
+    {
+      "enforced": true,
+      "expected_kind": "information_loss",
+      "id": "U05",
+      "layer": "E",
+      "note": "comparator is a reference rule set, not integrated into a pipeline"
+    },
+    {
+      "enforced": true,
+      "expected_kind": "semantic_violation",
+      "id": "U06",
+      "layer": "E",
+      "note": "comparator is a reference rule set, not integrated into a pipeline"
+    },
+    {
+      "enforced": true,
+      "expected_kind": "information_loss",
+      "id": "U07",
+      "layer": "E",
+      "note": "comparator is a reference rule set, not integrated into a pipeline"
+    },
+    {
+      "enforced": true,
+      "expected_kind": "information_loss",
+      "id": "U08",
+      "layer": "E",
+      "note": "comparator is a reference rule set, not integrated into a pipeline"
+    },
+    {
+      "enforced": true,
+      "expected_kind": "semantic_violation",
+      "id": "U09",
+      "layer": "E",
+      "note": "comparator is a reference rule set, not integrated into a pipeline"
+    },
+    {
+      "enforced": true,
+      "expected_kind": "semantic_violation",
+      "id": "U10",
+      "layer": "E",
+      "note": "comparator is a reference rule set, not integrated into a pipeline"
+    },
+    {
+      "enforced": true,
+      "expected_kind": "semantic_violation",
+      "id": "U11",
+      "layer": "E",
+      "note": "comparator is a reference rule set, not integrated into a pipeline"
+    },
+    {
+      "enforced": true,
+      "expected_kind": "information_loss",
+      "id": "U12",
+      "layer": "E",
+      "note": "comparator is a reference rule set, not integrated into a pipeline"
+    },
+    {
+      "enforced": true,
+      "expected_kind": "semantic_violation",
+      "id": "U13",
+      "layer": "E",
+      "note": "comparator is a reference rule set, not integrated into a pipeline"
+    },
+    {
+      "enforced": true,
+      "expected_kind": "semantic_violation",
+      "id": "U14",
+      "layer": "E",
+      "note": "comparator is a reference rule set, not integrated into a pipeline"
+    },
+    {
+      "enforced": true,
+      "expected_kind": "information_loss",
+      "id": "U15",
+      "layer": "E",
+      "note": "comparator is a reference rule set, not integrated into a pipeline"
+    },
+    {
+      "enforced": true,
+      "expected_kind": "unsupported_addition",
+      "id": "U16",
+      "layer": "E",
+      "note": "comparator is a reference rule set, not integrated into a pipeline"
+    }
+  ]
+}

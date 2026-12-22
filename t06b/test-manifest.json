@@ -1,0 +1,65 @@
+{
+  "commands": [
+    "python3 t06b/gen.py",
+    "python3 t06b/gen.py --verify",
+    "python3 -c \"import json;from jsonschema import Draft202012Validator as D;D.check_schema(json.load(open('t06b/schema.json')));print('2020-12 schema OK')\""
+  ],
+  "contract_id": "urn:mmdp:t06b:extraction:1",
+  "contract_version": "T06B-EXTRACTION-1",
+  "executed_counts": {
+    "K_contract": 17,
+    "K_passed": 10,
+    "R_enforced": 0,
+    "R_written": 4,
+    "U_passed": 16,
+    "U_rules": 16,
+    "U_saboteur": 16,
+    "ablation_runs": 7171,
+    "protection_discovery_cases": 14
+  },
+  "failures": [],
+  "fallback_artifact": "schema.draft07.json (definitions)",
+  "files": [
+    {
+      "bytes": 5063,
+      "file": "schema.json",
+      "sha256": "ae1d31793a71eeeec8398b0405b46daa04a7d0b80696baac3b3d7828841e35d7"
+    },
+    {
+      "bytes": 5136,
+      "file": "schema.draft07.json",
+      "sha256": "b609767192d233dc342ea0df4c7466cbdda4600780a49fb62554ccdf81193884"
+    },
+    {
+      "bytes": 27785,
+      "file": "fixtures.json",
+      "sha256": "5a8522b3632b4dbd5f419de2c2212646b5fa8b4b9a9159d2d6f68fbff4d77200"
+    },
+    {
+      "bytes": 6131,
+      "file": "expected-results.json",
+      "sha256": "51ff110cded53519f92f5bc397d6b4ace6914b4a05614348dcdf1f74a0b02d40"
+    },
+    {
+      "bytes": 4811,
+      "file": "protection-discovery.json",
+      "sha256": "017aa5e9d0e2ded3a28491644d466c190d0d4db7cb36130f17e157c44643e67a"
+    },
+    {
+      "bytes": 2278,
+      "file": "known-limitations.json",
+      "sha256": "66f43daf432dec8ad3d0dbe222d6e0b4666efb76350cb9b9e82e49bfa89692b7"
+    }
+  ],
+  "runtime": {
+    "node": "not invoked by this generator",
+    "python": "3.11.2 (main, Apr  8 2026, 01:58:00) [GCC 12.2.0]"
+  },
+  "status": "NOT FROZEN",
+  "target_schema_draft": "2020-12",
+  "validator_used_in_this_run": "fastjsonschema/draft07-semantics",
+  "written_but_not_executed": [
+    "R01-R04 enforcement (layer E absent)",
+    "any TypeScript harness"
+  ]
+}

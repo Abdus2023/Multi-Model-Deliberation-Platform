@@ -1,0 +1,240 @@
+{
+  "$defs": {
+    "abstention": {
+      "additionalProperties": false,
+      "properties": {
+        "explanation": {
+          "type": "string"
+        },
+        "reason_code": {
+          "enum": [
+            "ambiguous_scope",
+            "ambiguous_reference",
+            "unparseable_relation",
+            "insufficient_context",
+            "reported_claim_not_representable",
+            "other"
+          ]
+        },
+        "source_spans": {
+          "items": {
+            "$ref": "#/$defs/span"
+          },
+          "minItems": 1,
+          "type": "array"
+        }
+      },
+      "required": [
+        "source_spans",
+        "reason_code"
+      ],
+      "type": "object"
+    },
+    "claim": {
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "proposition": {
+                "properties": {
+                  "relation_kind": {
+                    "enum": [
+                      "association",
+                      "causal",
+                      "temporal"
+                    ]
+                  }
+                },
+                "required": [
+                  "relation_kind"
+                ]
+              }
+            },
+            "required": [
+              "proposition"
+            ]
+          },
+          "then": {
+            "properties": {
+              "proposition": {
+                "required": [
+                  "object"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "properties": {
+        "conditions": {
+          "items": {
+            "$ref": "#/$defs/qualifiedText"
+          },
+          "type": "array"
+        },
+        "domain": {
+          "$ref": "#/$defs/qualifiedText"
+        },
+        "evidence_spans": {
+          "items": {
+            "$ref": "#/$defs/span"
+          },
+          "minItems": 1,
+          "type": "array"
+        },
+        "exceptions": {
+          "items": {
+            "$ref": "#/$defs/qualifiedText"
+          },
+          "type": "array"
+        },
+        "local_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "proposition": {
+          "$ref": "#/$defs/proposition"
+        }
+      },
+      "required": [
+        "local_id",
+        "proposition",
+        "conditions",
+        "exceptions",
+        "evidence_spans"
+      ],
+      "type": "object"
+    },
+    "proposition": {
+      "additionalProperties": false,
+      "properties": {
+        "epistemic_operator": {
+          "enum": [
+            "asserted",
+            "not_established",
+            "unspecified"
+          ]
+        },
+        "modality": {
+          "enum": [
+            "possible",
+            "probable",
+            "certain",
+            "unspecified"
+          ]
+        },
+        "object": {
+          "$ref": "#/$defs/qualifiedText"
+        },
+        "polarity": {
+          "enum": [
+            "positive",
+            "negative"
+          ]
+        },
+        "predicate": {
+          "$ref": "#/$defs/qualifiedText"
+        },
+        "quantifier": {
+          "enum": [
+            "exists",
+            "forall",
+            "unspecified"
+          ]
+        },
+        "relation_kind": {
+          "enum": [
+            "association",
+            "causal",
+            "temporal",
+            "unspecified"
+          ]
+        },
+        "subject": {
+          "$ref": "#/$defs/qualifiedText"
+        }
+      },
+      "required": [
+        "subject",
+        "predicate",
+        "quantifier",
+        "polarity",
+        "modality",
+        "epistemic_operator",
+        "relation_kind"
+      ],
+      "type": "object"
+    },
+    "qualifiedText": {
+      "additionalProperties": false,
+      "properties": {
+        "evidence_spans": {
+          "items": {
+            "$ref": "#/$defs/span"
+          },
+          "minItems": 1,
+          "type": "array"
+        },
+        "text": {
+          "minLength": 1,
+          "type": "string"
+        }
+      },
+      "required": [
+        "text",
+        "evidence_spans"
+      ],
+      "type": "object"
+    },
+    "span": {
+      "additionalProperties": false,
+      "properties": {
+        "end": {
+          "minimum": 1,
+          "type": "integer"
+        },
+        "quote": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "start": {
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "start",
+        "end",
+        "quote"
+      ],
+      "type": "object"
+    }
+  },
+  "$id": "urn:mmdp:t06b:extraction:1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "abstentions": {
+      "items": {
+        "$ref": "#/$defs/abstention"
+      },
+      "type": "array"
+    },
+    "claims": {
+      "items": {
+        "$ref": "#/$defs/claim"
+      },
+      "type": "array"
+    },
+    "schema_version": {
+      "const": "T06B-EXTRACTION-1"
+    }
+  },
+  "required": [
+    "schema_version",
+    "claims",
+    "abstentions"
+  ],
+  "type": "object"
+}

@@ -1,0 +1,20 @@
+{
+  "abstention_cost": "UNMEASURED. v1 mandatory abstention on reported speech is expected to depress recall sharply.",
+  "abstention_metrics": "keep abstention_rate_by_declared_reason (model output, descriptive) SEPARATE from abstention_rate_by_confirmed_reason (layer E, correctness of the reason). Never merge. Denominator must be stated: document-level != claim-level.",
+  "blocking_policy": "violation+addition block; information_loss does not block but is mandatory-visible. Policy choice, not entailment.",
+  "completeness_claim": "'no open semantic defect known to me' is a scope report about the search performed, NOT a proof of semantic completeness.",
+  "gold_provenance": "all fixtures and gold structures authored by the assistant; NOT independently reviewed. Risk of reference bias: tests may agree with their author's assumptions without being linguistically correct.",
+  "gold_review_required": "blind independent re-annotation of gold, prioritising negation, attribution, causality, quantification; report inter-annotator agreement BEFORE using gold as ground truth. Gold must not be validated by the comparator it validates (circularity).",
+  "layer_E": "semantic comparator exists as a reference rule set; NOT wired into a pipeline. R01-R04 unenforced.",
+  "layers_not_implemented": [
+    "D alignment",
+    "F completeness",
+    "G agreement"
+  ],
+  "no_model_calls": "zero LLM invocations. Nothing here measures extraction accuracy of any model.",
+  "node18": "NOT TESTED. No Node runtime in authoring environment. No .ts harness delivered. Node 22 results are not Node 18 results.",
+  "protection_scope": "cuts derived only over the 9 implemented layers, not over all conceivable protections.",
+  "semantic_rules_are_policy": "relation/modality/epistemic classifications are declared policy over declared field definitions, not general logical truths.",
+  "validator_conformance": "authoring env had fastjsonschema (draft-04/06/07) only; 2020-12 conformance UNVERIFIED at authoring time. Generator prefers jsonschema/Draft202012Validator when present.",
+  "why_draft07_appeared_to_work": "$ref is a JSON Pointer; '#/$defs/x' resolves against the document tree even when '$defs' is an unknown keyword. Does not generalise to $id-scoped or recursive refs."
+}

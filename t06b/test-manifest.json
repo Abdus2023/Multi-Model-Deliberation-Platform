@@ -57,7 +57,7 @@
   },
   "status": "NOT FROZEN",
   "target_schema_draft": "2020-12",
-  "validator_used_in_this_run": "fastjsonschema/draft07-semantics",
+  "validator_used_in_this_run": "jsonschema/Draft202012Validator",
   "written_but_not_executed": [
     "R01-R04 enforcement (layer E absent)",
     "any TypeScript harness"

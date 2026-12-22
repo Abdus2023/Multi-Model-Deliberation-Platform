@@ -64,6 +64,34 @@ The contract schema is `NOT FROZEN` (see `t06b/known-limitations.json`).  The
 semantic comparator (layer E) and reported-speech fidelity (R01–R04) are
 reference rule sets that are not yet wired into a pipeline.
 
+## Deep analysis
+
+`sibling branch arena/9691f0c2` contains `docs/analysis/mmdp-deep-analysis.md` —
+a deep search & analysis of the deliberation thread (28 block files, 364 KB) with
+three evidence classes: machine census, re-execution, and prior-art scan. A copy
+of that report lives here at `docs/analysis/mmdp-deep-analysis.md` with an
+evidence index at `docs/analysis/evidence/`.
+
+Key findings relevant to this branch:
+
+* **F9** — the repository previously contained zero implementation; the `t04/`
+  and `t06b/` modules here are the first real code (seed for `src/mmdp/`).
+* **F2/F3** — re-execution reproduces the exact recorded numbers:
+  `NAIVE 4/8`, `REJECT-ALL 5/8`, `FAIR 8/8` (T04) and `FIXED 16/16`,
+  `their-type 14/16`, `invisible [B07, B09]` (T06b).
+* **F4/F5/F6** — both JSON Schemas pass `Draft202012Validator.check_schema`
+  under jsonschema 4.26.0; `fastjsonschema` compiles them silently; forbidden
+  fields (`completion_status`, `confidence`, …) are rejected by a live validator.
+
+**Prior-art positioning:** MMDP's value is disagreement-mapping + adjudication,
+not vote aggregation. Multiagent-debate gains largely collapse against
+matched-compute majority voting (Du et al. 2023 and follow-through), which
+vindicates the thread's thesis that agreement is not evidence. MMDP's T06b is
+stricter than current span-grounded extraction practice in pinned NFC source
+identity, a named UTF-16 offset convention with non-BMP negative tests, an
+explicit Cf-policy, degenerate-span rejection, and the `¬P ≠ ¬Proven(P)`
+qualifier distinction (`epistemic_operator`, `relation_kind`).
+
 ## Running all tests
 
 ```
